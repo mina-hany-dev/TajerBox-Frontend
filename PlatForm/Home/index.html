@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TajerBox | افتح متجرك</title>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#" dir="ltr"><svg width="34" height="28" viewBox="0 0 180 150" aria-hidden="true"><rect x="10" y="20" width="160" height="34" rx="8" fill="#ffd84d"/><path d="M22 54h136v70a18 18 0 0 1-18 18H40a18 18 0 0 1-18-18z" fill="#2743c4"/><path d="M62 92l20 20 36-38" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg> Tajer<span>Box</span></a>
+  <nav><a href="#features">المميزات</a><a href="#steps">إزاي تبدأ</a><a href="#faq">أسئلة</a></nav>
+  <div><a class="btn ghost" href="login.html">تسجيل الدخول</a> <a class="btn blue" href="register.html">إنشاء حساب</a></div>
+</header>
+<main>
+<section class="hero">
+  <h1>متجرك كله، <mark>في بوكس واحد</mark></h1>
+  <p>اعرض منتجاتك، استقبل طلباتك، وتابع مخزونك من مكان واحد. وعميلك يشتري من غير ما يعمل حساب.</p>
+  <div class="cta"><a class="btn blue big" href="register.html">ابدأ متجرك</a><a class="btn ghost big" href="#features">شوف المنصة</a></div>
+  <div class="app reveal">
+    <aside><b>لوحة المحل</b><span class="on">الطلبات</span><span>المنتجات</span><span>المخزون</span><span>الشحن</span></aside>
+    <div class="panel">
+      <div class="tabs" role="group" aria-label="حالة الطلبات"><button data-f="all" aria-pressed="true">الكل</button><button data-f="new" aria-pressed="false">جديد</button><button data-f="ship" aria-pressed="false">في الشحن</button></div>
+      <ul id="orders">
+        <li data-s="new"><b>طلب 1042</b><span>برفان 100 مل، الفيوم</span><button class="state">جديد</button></li>
+        <li data-s="ship"><b>طلب 1041</b><span>سماعة سوداء، الجيزة</span><button class="state">في الشحن</button></li>
+        <li data-s="new"><b>طلب 1040</b><span>تيشيرت L، القاهرة</span><button class="state">جديد</button></li>
+      </ul>
+      <small>بيانات تجريبية. دوس على «جديد» وحرّك الطلب.</small>
+    </div>
+  </div>
+</section>
+<section class="sec" id="features">
+  <h2>كل اللي المحل محتاجه</h2>
+  <div class="bento">
+    <article class="wide dark reveal"><h3>متجر باسمك</h3><p>تصميم جاهز بلوجو محلك ولونه، من غير مطور ولا إعدادات.</p></article>
+    <article class="yellow reveal"><h3>طلب من غير حساب</h3><p>اسم وموبايل وعنوان وخلاص.</p></article>
+    <article class="reveal"><h3>مخزون لكل اختيار</h3><p>مقاس أو لون أو حجم، واللي خلص يقفل.</p></article>
+    <article class="reveal"><h3>شحن حسب المحافظة</h3><p>العميل يشوف الإجمالي قبل ما يأكد.</p></article>
+    <article class="blue-card reveal"><h3>فلوسك ليك</h3><p>عند الاستلام، أو تحويل على حسابك مع اسكرين تراجعه.</p></article>
+  </div>
+</section>
+<section class="sec">
+  <h2>لكل محل بيبيع قطاعي</h2>
+  <div class="steps types">
+    <div class="reveal"><h3>ملابس وإكسسوارات</h3><p>مقاسات وألوان، ومخزون لكل اختيار.</p></div>
+    <div class="reveal"><h3>إلكترونيات</h3><p>صور ومواصفات واضحة قبل الطلب.</p></div>
+    <div class="reveal"><h3>عطور وتجميل</h3><p>أحجام مختلفة بأسعارها.</p></div>
+  </div>
+</section>
+<section class="sec">
+  <h2>يومك قبل وبعد</h2>
+  <div class="compare">
+    <div class="reveal"><h3>من غير متجر</h3><ul><li>ترد على السعر والشحن لكل عميل</li><li>تجمع العنوان من الرسايل</li><li>تكتشف إن المنتج خلص بعد الطلب</li></ul></div>
+    <div class="after reveal"><h3>مع TajerBox</h3><ul><li>السعر والشحن قدام العميل</li><li>الطلب يوصلك ببياناته كاملة</li><li>المخزون يقل مع كل طلب</li></ul></div>
+  </div>
+</section>
+<section class="sec" id="steps">
+  <h2>تبدأ في تلات خطوات</h2>
+  <ol class="steps"><li class="reveal"><h3>اعمل حساب</h3><p>بالموبايل وكلمة سر.</p></li><li class="reveal"><h3>ضيف منتجاتك</h3><p>صورة وسعر واختيارات.</p></li><li class="reveal"><h3>شارك اللينك</h3><p>في البايو أو البوست أو الشات.</p></li></ol>
+</section>
+<section class="sec faq" id="faq">
+  <h2>أسئلة التجار</h2>
+  <details><summary>محتاج أعرف برمجة؟</summary><p>لا، بتختار تصميم جاهز وتضيف منتجاتك.</p></details>
+  <details><summary>فيه عمولة على المبيعات؟</summary><p>لا، النظام اشتراك ثابت.</p></details>
+  <details><summary>العميل لازم يعمل حساب؟</summary><p>لا، بيكتب اسمه وموبايله وعنوانه ويطلب.</p></details>
+  <details><summary>الفلوس بتروح فين؟</summary><p>ليك مباشرة. TajerBox مابيستقبلش فلوس عملائك.</p></details>
+</section>
+<section class="end reveal"><h2>محلك يستاهل واجهة تليق بيه</h2><a class="btn yellow big" href="register.html">إنشاء حساب</a></section>
+</main>
+<footer>
+  <div><b dir="ltr">TajerBox</b><p>متجرك الإلكتروني من غير تعقيد.</p></div>
+  <div><b>المنصة</b><a href="#features">المميزات</a><a href="#steps">إزاي تبدأ</a><a href="#faq">أسئلة</a></div>
+  <div><b>حسابك</b><a href="login.html">تسجيل الدخول</a><a href="register.html">إنشاء حساب</a></div>
+  <small>© 2026 TajerBox</small>
+</footer>
+<script src="js/home.js"></script>
+</body>
+</html>

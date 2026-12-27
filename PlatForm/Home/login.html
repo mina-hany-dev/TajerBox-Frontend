@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل الدخول | TajerBox</title>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body class="auth">
+<aside class="side"><a class="logo" href="index.html" dir="ltr">TajerBox</a><h2>أهلاً بيك تاني. طلباتك مستنياك.</h2><p>منتجاتك وطلباتك ومخزونك في مكان واحد.</p>
+<div class="art" aria-hidden="true"><span class="chip">طلب جديد، القاهرة</span><span class="chip">المخزون اتحدّث</span><span class="chip">الطلب اتشحن</span><div class="bx">TajerBox</div></div></aside>
+<main>
+  <form id="authForm" data-mode="login" novalidate>
+    <nav class="switch"><a href="login.html" class="on">دخول</a><a href="register.html">حساب جديد</a></nav><h1>تسجيل الدخول</h1><button type="button" class="google" id="google"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-2.7-.4-4H24v7.500h12c-.3 2-1.6 5-4.600 7l7 5.4c4.200-3.900 6.6-9.600 6.600-15.900z"/><path fill="#34A853" d="M24 46c5.900 0 10.900-2 14.500-5.300l-7-5.4c-1.900 1.300-4.400 2.200-7.500 2.200-5.800 0-10.7-3.800-12.4-9.100l-7.200 5.600C8 41 15.400 46 24 46z"/><path fill="#FBBC05" d="M11.6 28.4a13 13 0 0 1 0-8.800L4.400 14a22 22 0 0 0 0 20z"/><path fill="#EA4335" d="M24 10.500c3.300 0 5.500 1.400 6.8 2.600l6.300-6.100C33.200 3.400 28.900 2 24 2 15.400 2 8 7 4.400 14l7.2 5.600C13.300 14.300 18.200 10.500 24 10.500z"/></svg> الدخول باستخدام Google</button><div class="or"><span>أو بالموبايل أو الإيميل</span></div>
+
+    <label for="identity">الموبايل أو الإيميل</label><input id="identity" type="text" dir="auto" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="01xxxxxxxxx أو name@example.com">
+    <label for="password">كلمة المرور</label>
+    <div class="pw"><input id="password" type="password" autocomplete="current-password"><button type="button" class="eye" id="toggle" aria-label="إظهار كلمة المرور" aria-pressed="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M4 4l16 16"/></svg></button></div>
+    <p id="msg" aria-live="polite"></p>
+    <button class="btn blue big" type="submit">دخول</button>
+    <p>معندكش حساب؟ <a href="register.html">اعمل حساب</a></p>
+  </form>
+</main>
+<script src="js/auth.js"></script>
+</body>
+</html>

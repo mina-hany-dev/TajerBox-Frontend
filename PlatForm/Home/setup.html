@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إعداد المتجر | TajerBox</title>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/setup.css">
+</head>
+<body>
+<header><a href="index.html" dir="ltr">Tajer<span>Box</span></a><small>خطوة أخيرة وتبقى جاهز</small></header>
+<main>
+  <form id="form" novalidate>
+    <h1>إعداد متجرك</h1>
+    <label for="name">اسم المحل <small class="err" id="nameErr"></small></label>
+    <input id="name" maxlength="30">
+    <label for="slug">لينك المتجر <small class="err" id="slugErr"></small></label>
+    <div class="link" dir="ltr"><input id="slug" maxlength="30" placeholder="my-shop"><span>.tajerbox.com</span></div>
+    <label for="logo">اللوجو (اختياري) <small class="err" id="logoErr"></small></label>
+    <input id="logo" type="file" accept="image/png,image/jpeg,image/webp">
+    <fieldset><legend>لون المتجر</legend>
+      <label class="sw" style="--c:#2743c4"><input type="radio" name="color" value="#2743c4" aria-label="أزرق"></label>
+      <label class="sw" style="--c:#0f766e"><input type="radio" name="color" value="#0f766e" aria-label="أخضر"></label>
+      <label class="sw" style="--c:#b4235a"><input type="radio" name="color" value="#b4235a" aria-label="نبيتي"></label>
+      <label class="sw" style="--c:#6d28d9"><input type="radio" name="color" value="#6d28d9" aria-label="بنفسجي"></label>
+      <label class="sw" style="--c:#141d38"><input type="radio" name="color" value="#141d38" aria-label="كحلي"></label>
+    </fieldset>
+    <fieldset><legend>التصميم</legend>
+      <label class="opt"><input type="radio" name="design" value="grid"> شبكة</label>
+      <label class="opt"><input type="radio" name="design" value="list"> قايمة</label>
+    </fieldset>
+    <button type="submit">حفظ المتجر</button>
+    <p id="msg" aria-live="polite"></p>
+  </form>
+  <section aria-label="معاينة المتجر">
+    <div class="phone" id="phone">
+      <div class="head"><img id="logoImg" alt="" hidden><b id="title"></b></div>
+      <div class="items">
+        <div><i></i><span>منتج تجريبي</span><em>250 ج</em></div>
+        <div><i></i><span>منتج تجريبي</span><em>400 ج</em></div>
+        <div><i></i><span>منتج تجريبي</span><em>150 ج</em></div>
+        <div><i></i><span>منتج تجريبي</span><em>320 ج</em></div>
+      </div>
+    </div>
+    <p dir="ltr" id="url"></p>
+  </section>
+</main>
+<script src="js/data.js"></script>
+<script src="js/setup.js"></script>
+</body>
+</html>
